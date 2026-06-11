@@ -66,7 +66,7 @@ export default function LandingPage() {
       description="From stunning websites and polished resumes to viral-ready scripts and Instagram growth—we handle your complete digital footprint so you can focus on your business"
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-desktop-workspace_53876-30381.jpg",          imageAlt: "Modern web design on a computer screen"},
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-desktop-workspace_53876-30381.jpg?_wi=1",          imageAlt: "Modern web design on a computer screen"},
         {
           imageSrc: "http://img.b2bpic.net/free-photo/closeup-woman-using-laptop-while-drinking-wine-office_637285-9617.jpg",          imageAlt: "Professional resume template on a laptop"},
         {
@@ -205,7 +205,7 @@ export default function LandingPage() {
             "Custom 5-Page Website",            "Advanced Resume & Portfolio",            "5 Social Media Scripts & Content Plan",            "Full Instagram Management (1 month)",            "Dedicated Account Manager",            "SEO Optimization"],
           button: {
             text: "Contact for Enterprise"},
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-desktop-workspace_53876-30381.jpg",          imageAlt: "vector icon of responsive web design"},
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-desktop-workspace_53876-30381.jpg?_wi=2",          imageAlt: "vector icon of responsive web design"},
       ]}
       title="Transparent Pricing, Real Value"
       description="Choose the plan that fits your ambition. Our straightforward pricing ensures you get premium services without hidden costs."
