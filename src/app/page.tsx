@@ -83,7 +83,7 @@ export default function LandingPage() {
       description="From stunning websites and polished resumes to viral-ready scripts and Instagram growth—we handle your complete digital footprint so you can focus on your business"
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-desktop-workspace_53876-30381.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-desktop-workspace_53876-30381.jpg?_wi=1",
           imageAlt: "Modern web design on a computer screen",
         },
         {
@@ -347,7 +347,7 @@ export default function LandingPage() {
           button: {
             text: "Contact for Enterprise",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-desktop-workspace_53876-30381.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-desktop-workspace_53876-30381.jpg?_wi=2",
           imageAlt: "vector icon of responsive web design",
         },
       ]}
